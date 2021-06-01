@@ -1,1 +1,1 @@
-Welcome to the Catlab.jl wiki!
+Welcome to the Catlab.jl wiki! The wiki contains information for developers and contributors. Users looking for resources should consult the [AlgebraicJulia home page](https://www.algebraicjulia.org/), the [blog](https://www.algebraicjulia.org/blog), and the official [Catlab documentation](https://algebraicjulia.github.io/Catlab.jl/stable/).
